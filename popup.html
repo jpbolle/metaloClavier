@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Clavier Métalo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>Mon Clavier Métalo</h1>
+            <div class="filters">
+                <label for="level-select">Niveau :</label>
+                <select id="level-select">
+                    <option value="all">Tous (CP/CE1)</option>
+                    <option value="CP">CP</option>
+                    <option value="CE1">CE1</option>
+                </select>
+            </div>
+        </header>
+
+        <section id="display-area">
+            <div id="current-phonemes" class="phonemes-display"></div>
+            <div class="action-buttons">
+                <button id="backspace-btn" class="action-btn" aria-label="Supprimer un son"
+                    title="Supprimer le dernier son">⌫</button>
+                <button id="clear-btn" class="action-btn" aria-label="Tout effacer" title="Tout effacer">🗑️</button>
+            </div>
+        </section>
+
+        <section id="results-area">
+            <p id="no-results-msg">Tapez des sons pour trouver des mots.</p>
+            <ul id="word-list"></ul>
+        </section>
+
+        <section id="keyboard-area">
+            <div id="main-keyboard" class="keyboard"></div>
+        </section>
+    </div>
+    <script src="logic.js"></script>
+</body>
+
+</html>

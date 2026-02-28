@@ -1,0 +1,16 @@
+/* content.css — Styles de l'overlay Métalo injecté dans les pages */
+
+#metalo-host {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 33vh !important;
+    min-height: 260px !important;
+    z-index: 2147483647 !important;
+    pointer-events: auto !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}

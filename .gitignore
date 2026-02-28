@@ -1,0 +1,17 @@
+# Dépendances Node (non requises pour l'extension Chrome)
+node_modules/
+
+# Logs npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers système macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Dossiers d'environnement virtuel (au cas où)
+.env
+.venv
+env/
+venv/

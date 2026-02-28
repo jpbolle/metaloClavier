@@ -1,0 +1,17 @@
+{
+    "name": "mon-clavier-metalo",
+    "version": "1.0.0",
+    "description": "API pour le clavier Métalo",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "axios": "^1.13.5",
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "fluent-ffmpeg": "^2.1.3",
+        "form-data": "^4.0.5",
+        "xlsx": "^0.18.5"
+    }
+}

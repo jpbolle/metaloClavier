@@ -1,0 +1,41 @@
+{
+    "manifest_version": 3,
+    "name": "Mon Clavier Métalo",
+    "version": "2.0",
+    "description": "Un clavier phonétique pour aider les élèves de primaire à écrire sans fautes.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Afficher / Masquer le clavier Métalo"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "content.css"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "database.json"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
